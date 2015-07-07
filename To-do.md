@@ -1,2 +1,2 @@
--Implement an addWatcher endpoint to which we can send a query for a product
+-Implement an addWatcher endpoint to which we can send a query for a product  
 -Implement front end that utilizes such endpoint (preferably a background service or such)
