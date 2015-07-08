@@ -37,17 +37,17 @@ This is usually done after editing the models.py file
   
 
 #Client Installation 
-##Requirements
+##Requirements   
 `nodejs`   
 `npm`   
 `bower`   
 `grunt`    
 
-In order to install the client webapp, go to the client folder and run the following: 
+In order to install the client webapp, go to the client folder and run the following:   
 `npm install`    
 `bower install`   
 
-##Serving the Webapp
+##Serving the Webapp  
 `grunt serve`   
 
 
