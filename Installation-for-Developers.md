@@ -31,7 +31,23 @@ It is advised to install these Python tools inside a `virtualenv` envelope.
 `python manage.py migrate` 
 
 ##After Altering Database Models
-This is usually done after editing the models.py file
-`python manage.py makemigrations`   
-`python manage.py migrate`   
+This is usually done after editing the models.py file  
+`python manage.py makemigrations`    
+`python manage.py migrate`    
   
+
+#Client Installation 
+##Requirements
+`nodejs`   
+`npm`   
+`bower`   
+`grunt`    
+
+In order to install the client webapp, go to the client folder and run the following: 
+`npm install`    
+`bower install`   
+
+##Serving the Webapp
+`grunt serve`   
+
+
