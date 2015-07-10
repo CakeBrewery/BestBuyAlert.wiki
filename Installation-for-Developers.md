@@ -18,6 +18,7 @@ It is advised to install these Python tools inside a `virtualenv` envelope.
 `pip install djangorestframework`  
 `pip install requests`  
 `pip install django-cors-headers`  
+`pip install django-crontab`
 
 ##Running the First Time
 `python manage.py makemigrations`   
